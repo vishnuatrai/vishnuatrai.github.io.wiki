@@ -7,6 +7,6 @@ rake generate
 
 rake preview
 
-git clone git@github.com:vatrai/vatrai.github.io.git _deploy
+git clone git@github.com:vishnuatrai/vishnuatrai.github.io.git _deploy
 
 rake gen_deploy
