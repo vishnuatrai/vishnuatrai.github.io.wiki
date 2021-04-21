@@ -1,3 +1,6 @@
+
+rm -rf ~/.rvm/usr/ssl/man
+
 rvm pkg install openssl 
 
 rvm requirements run 
